@@ -1,0 +1,299 @@
+.signup_div *{
+    margin: 0px;
+    padding: 0px;
+}
+.signup_div .head1 {
+    position: fixed;
+     top: 0;
+    left: 0; 
+    width: 100%; 
+z-index: 1000; 
+       background-color: #23a455
+}
+.signup_div .container{
+    position: sticky;
+}
+.signup_div .div1{
+    height: 70px;
+}
+.signup_div .head1{
+height: 70px;
+padding-left: 30px;
+padding-right: 30px;
+display: flex;
+box-sizing: border-box;
+}
+
+.signup_div .tag img{
+    width: 180px;
+    height: 30px;
+    cursor: pointer;
+}
+.signup_div .head{
+    width: 230px;
+        padding-top: 20px;
+padding-bottom: 20px;
+}
+
+/* Div 2 */
+
+.signup_div .div2{
+    width: 935px;
+    height: 70px;
+    box-sizing: border-box;
+            padding-top: 24px;
+padding-bottom: 24px;
+}
+.signup_div li{
+    list-style-type: none;
+}
+.signup_div ul{
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+}
+.signup_div .a{
+     font-family: Roboto, sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+        color: white;
+     margin-right: 30px;
+         text-decoration: none;
+
+     cursor: pointer;
+     transition: 0.4s;
+}
+.signup_div .a:hover{
+    color: rgb(206, 202, 202)
+}
+.signup_div .b{
+    font-family: Roboto, sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+ color: white;
+        margin-right: 30px;
+         cursor: pointer;
+     transition: 0.4s;
+     text-decoration: none;
+}
+.signup_div .b:hover{
+    color: rgb(206, 202, 202)
+}
+.signup_div .c{
+     font-family: "Roboto", sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+       color:white;
+    margin-right: 49px;
+     cursor: pointer;
+     transition: 0.4s;
+          text-decoration: none;
+
+}
+.signup_div .c:hover{
+    color: rgb(206, 202, 202)
+}
+.signup_div .d{
+    font-family: Roboto, sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+      color: white;
+
+    margin-right: 25px;
+     cursor: pointer;
+     transition: 0.4s;
+          text-decoration: none;
+
+}
+.signup_div .d:hover{
+    color: rgb(206, 202, 202)
+}
+.signup_div .e{
+     font-family: Roboto, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+        color:white;
+    border: 1px solid white;
+   padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    box-sizing: border-box;
+    border-radius: 70px;
+  margin-right: 12px;
+   cursor: pointer;
+       text-decoration: none;
+
+}
+.signup_div .e:hover{
+    background-color: rgb(223, 220, 220)
+}
+.signup_div .f{
+      font-family: Roboto, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    background-color: white;
+     border: 1px solid rgb(57, 163, 98);
+   padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    box-sizing: border-box;
+    border-radius: 70px;
+    color: rgb(57, 163, 98);
+      margin-right: 15px;
+       cursor: pointer;
+          text-decoration: none;
+
+}
+.signup_div .f:hover{
+    background-color: rgb(231, 227, 227);
+    color:rgb(57, 163, 98)
+}
+.signup_div #second-div {
+    padding-left: 30px;
+    padding-right: 30px;
+    background-color: #23a455;
+    box-sizing: border-box;
+    padding-bottom: 30px;
+    padding-top: 40px;
+}
+.signup_div #second-div div h1 {
+    color: white;
+    font-family: "Roboto", Sans-serif;
+    font-size: 42px;
+    font-weight: 600;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+.signup_div #second-div div p {
+    color: white;
+    font-family: "Roboto", Sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    box-sizing: border-box;
+}
+.signup_div #second-div2{
+    text-align: center;
+    margin-top: 10px;
+     box-sizing: border-box;
+}
+.signup-flex {
+    display: flex;
+    justify-content: space-around;
+    box-sizing: border-box;
+    padding: 50px 60px;
+}
+
+.signup-main {
+    width: 430px;
+    margin-top: 50px;
+}
+
+.signup-heading {
+    background-color: #8b43ff;
+    text-align: center;
+    padding: 10px;
+}
+
+.signup-heading h3 {
+    color: white;
+    font-size: 30px;
+    margin: 0;
+   font-family: Roboto, sans-serif;
+}
+
+.signup-form {
+    padding: 30px;
+    box-sizing: border-box;
+    width: 430px;
+    background-color: #EFE4FF;
+}
+
+.signup-form form {
+    width: 100%;
+}
+
+.signup-form label {
+    display: block;
+    text-transform: uppercase;
+    font-family: "Roboto", Sans-serif;
+    margin-bottom: 5px;
+}
+
+.signup-form input {
+    padding: 10px 15px;
+    width: 337px;
+    height: 40px;
+    border: 1px solid black;
+    background-color: #ffffff;
+    font-size: 15px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+.signup-password {
+    position: relative;
+    width: 337px;
+}
+
+.signup-password input {
+    width: 337px;
+}
+
+.signup-password i {
+    position: absolute;
+    right: 10px;
+    top: 12px;
+    cursor: pointer;
+}
+
+.signup-form button {
+    background-color: #8b43ff;
+    font-family: "Roboto", Sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 12px 50px;
+    border-radius: 50px;
+    border: none;
+    color: white;
+    display: block;
+    margin: auto;
+    margin-top: 10px;
+    cursor: pointer;
+}
+#background{
+      background-color: #23a455;
+}
+.signup-info {
+    width: 480px;
+    margin-top: 100px;
+}
+
+.signup-info h2 {
+    color: #23a455;
+    font-size: 30px;
+    font-weight: 600;
+       font-family: "Roboto", Sans-serif;
+}
+
+.signup-info p {
+    font-family: "Roboto", Sans-serif;
+    line-height: 1.6;
+    font-size: 18px;
+}
+#paragraph1{
+    color: red;
+}
+#paragraph2{
+    color: red;
+}
+#paragraph3{
+    color: red;
+}
+#paragraph4{
+    color: red;
+}
+#backend_error{
+color: red;
+}

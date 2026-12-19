@@ -1,0 +1,500 @@
+.how-it-works-page *{
+    margin: 0px;
+    padding: 0px;
+}
+.how-it-works-page .head1 {
+    position: fixed;
+     top: 0;
+    left: 0; 
+    width: 100%; 
+z-index: 1000; 
+       background-color: #23a455
+}
+.how-it-works-page .container{
+    position: sticky;
+}
+.how-it-works-page .div1{
+    height: 70px;
+}
+.how-it-works-page .head1{
+height: 70px;
+padding-left: 30px;
+padding-right: 30px;
+display: flex;
+box-sizing: border-box;
+}
+
+.how-it-works-page .tag img{
+    width: 180px;
+    height: 30px;
+    cursor: pointer;
+}
+.how-it-works-page .head{
+    width: 230px;
+        padding-top: 20px;
+padding-bottom: 20px;
+}
+
+/* Div 2 */
+
+.how-it-works-page .div2{
+    width: 935px;
+    height: 70px;
+    box-sizing: border-box;
+            padding-top: 24px;
+padding-bottom: 24px;
+}
+.how-it-works-page li{
+    list-style-type: none;
+}
+.how-it-works-page ul{
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+}
+.how-it-works-page .a{
+     font-family: Roboto, sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+         color: #b7b7b7;
+     margin-right: 30px;
+         text-decoration: none;
+
+     cursor: pointer;
+     transition: 0.4s;
+}
+.how-it-works-page .a:hover{
+    color: rgb(206, 202, 202)
+}
+.how-it-works-page .b{
+    font-family: Roboto, sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+ color: white;
+        margin-right: 30px;
+         cursor: pointer;
+     transition: 0.4s;
+     text-decoration: none;
+}
+.how-it-works-page .b:hover{
+    color: rgb(206, 202, 202)
+}
+.how-it-works-page .c{
+     font-family: "Roboto", sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+       color:white;
+    margin-right: 49px;
+     cursor: pointer;
+     transition: 0.4s;
+          text-decoration: none;
+
+}
+.how-it-works-page .c:hover{
+    color: rgb(206, 202, 202)
+}
+.how-it-works-page .d{
+    font-family: Roboto, sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+      color:white;
+    margin-right: 25px;
+     cursor: pointer;
+     transition: 0.4s;
+          text-decoration: none;
+
+}
+.how-it-works-page .d:hover{
+    color: rgb(206, 202, 202)
+}
+.how-it-works-page .e{
+     font-family: Roboto, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+        color:white;
+    border: 1px solid white;
+   padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    box-sizing: border-box;
+    border-radius: 70px;
+  margin-right: 12px;
+   cursor: pointer;
+       text-decoration: none;
+
+}
+.how-it-works-page .e:hover{
+    background-color: rgb(223, 220, 220)
+}
+.how-it-works-page .f{
+      font-family: Roboto, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    background-color: white;
+     border: 1px solid rgb(57, 163, 98);
+   padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    box-sizing: border-box;
+    border-radius: 70px;
+    color: rgb(57, 163, 98);
+      margin-right: 15px;
+       cursor: pointer;
+          text-decoration: none;
+
+}
+.how-it-works-page .f:hover{
+    background-color: rgb(231, 227, 227);
+    color:rgb(57, 163, 98)
+}
+.how-it-works-page #second-div {
+    padding-left: 30px;
+    padding-right: 30px;
+    background-color: #23a455;
+    box-sizing: border-box;
+    padding-bottom: 30px;
+    padding-top: 40px;
+}
+.how-it-works-page #second-div div h1 {
+    color: white;
+    font-family: "Roboto", Sans-serif;
+    font-size: 42px;
+    font-weight: 600;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+.how-it-works-page #second-div div p {
+    color: white;
+    font-family: "Roboto", Sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    box-sizing: border-box;
+}
+.how-it-works-page #second-div2 {
+    text-align: center;
+    margin-top: 10px;
+    box-sizing: border-box;
+}
+.how-it-works-page #third-div{
+    width: 454px;
+ }
+.how-it-works-page #third-div1 h1{
+color: #23a455;
+    font-family: "Roboto", Sans-serif;
+        font-size: 40px;
+    font-weight: 600;
+  }
+.how-it-works-page #third-div2{
+        font-family: "Roboto", Sans-serif;
+            font-size: 18px;
+}
+.how-it-works-page #third-div2 p{
+    color: black;
+       font-size: 18px;
+    line-height: 1.5;
+    max-width: 700px;
+    margin-top: 20px;
+}
+.how-it-works-page #third-div3 a{
+        font-family: "freight-sans-pro", Sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    fill: #ffffff;
+    color: #ffffff;
+    background-color: #8b4dfe;
+    border-radius: 40px 40px 40px 40px;
+  
+}
+.how-it-works-page #third-div3 a button{
+    border: none;
+     background-color: #8b4dfe;
+       font-size: 20px;
+    font-weight: 600;
+    color: white;
+      cursor: pointer;
+          border-radius: 40px 40px 40px 40px;
+          padding: 12px 24px 12px 24px;
+}
+.how-it-works-page #third-div3 a button:hover{
+         background-color: rgb(99, 45, 201);
+        
+}
+.how-it-works-page #third-div3 a button{
+    border: none;
+    margin-top: 20px;
+
+}
+.how-it-works-page #third-div3 a button:hover{
+     transform: scale(1.1, 1.1);
+     transition: 0.4s;
+
+}
+.how-it-works-page .flex-div1{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    box-sizing: border-box;
+}
+.how-it-works-page .img-div1{
+display: flex;
+align-items: end;
+margin-left: 20px;
+}
+.how-it-works-page .forth-div1 h2{
+color: #23a455;
+     font-family: "freight-sans-pro", Sans-serif;
+      font-size: 30px;
+    font-weight: 600;
+}
+
+.how-it-works-page .forth-div2 p{
+        font-size: 18px;
+     font-family: "freight-sans-pro", Sans-serif;
+        line-height: 1.5;
+    max-width: 700px;
+    color: black;
+    margin-top: 20px;
+}
+.how-it-works-page .forth-div2 p span{
+        color: #8b43ff;
+}
+.how-it-works-page .m-f-d{
+   background-color: #d5ffdf;
+   display: flex;
+   justify-content: space-around;
+   box-sizing: border-box;
+   padding-top: 60px;
+    padding-bottom: 10px;
+  padding-left: 160px;
+  padding-right: 160px;
+  margin-top: 50px;
+}
+.how-it-works-page .forth-div{
+    width: 445px;
+}
+.how-it-works-page .forth-div-3{
+      width: 370px;
+}
+.how-it-works-page .forth-div-3 img{
+    width: 370px;
+}
+.how-it-works-page .l-f-d{
+    background-color: #d5ffdf;
+   
+   box-sizing: border-box;
+   padding-top: 60px;
+    padding-bottom: 10px;
+  padding-left: 180px;
+  padding-right: 110px;
+   
+}
+.how-it-works-page .parents-img{
+    width: 205px;
+}
+.how-it-works-page .fifth-div1{
+    width: 406px;
+}
+.how-it-works-page .fifth-div1 h2{
+        font-size: 30px;
+    font-weight: 600;
+    color: #23a455;
+    box-sizing: border-box;
+         font-family: "freight-sans-pro", Sans-serif;
+}
+.how-it-works-page .fifth-div2{
+    width: 406px;
+}
+.how-it-works-page .fifth-div2 p{
+    font-size: 18px;
+      font-family: "freight-sans-pro", Sans-serif;
+             line-height: 1.5;
+    max-width: 700px;
+    margin-top: 20px;
+    color: black;
+}
+.how-it-works-page .fifth-div{
+    display: flex;
+    margin-top: 20px;
+      justify-content: space-around;
+}
+.how-it-works-page .budget img{
+    width: 225px;
+}
+.how-it-works-page .super-div{
+    background-color: #d5ffdf;
+}
+.how-it-works-page .started h2{
+    font-family: 'Roboto';
+    color:rgb(57, 163, 98);
+    font-weight: 600;
+    font-size: 35px;
+}
+.how-it-works-page .started{
+    padding:35px 35px 0px 35px;
+    text-align: center;
+    box-sizing: border-box;
+}
+.how-it-works-page .sign-up{
+text-align: center;
+box-sizing: border-box;
+width: 1140px;
+margin-top: 20px;
+}
+.how-it-works-page .sign-up button{
+   border: none;
+      padding-left: 80px;
+            padding-right: 80px;
+            padding-top: 15px;
+            padding-bottom: 15px;
+   border-radius: 50px;
+    background-color: #8b4dfe;
+
+}
+.how-it-works-page .btn-sign{
+    cursor: pointer;
+}
+.how-it-works-page .sign-up button {
+   color: white;
+    font-family: "Roboto", Sans-serif;
+    box-sizing: border-box;
+      font-size: 17px;
+    font-weight: 600;
+}
+.how-it-works-page .sign-up button:hover{
+         background-color: rgb(99, 45, 201);
+        
+}
+.how-it-works-page .sign-up button:hover{
+     transform: scale(1.1, 1.1);
+     transition: 0.4s;
+
+}
+.how-it-works-page .ul-li-2{
+   margin-top: 10px;;
+   box-sizing: border-box;
+}
+.how-it-works-page .li-1{
+    color:#23a455;
+        font-size: 18px;
+    font-weight: 400;
+        font-family: "Roboto", Sans-serif;
+}
+.how-it-works-page .li-2{
+    color:#23a455;
+         font-size: 22px;
+    font-weight: 400;
+      margin-left: 10px;
+}
+.how-it-works-page .li-3{
+    color:#23a455;
+       font-size: 22px;
+    font-weight: 400;
+    margin-left: 10px;
+}
+.how-it-works-page .footer-div{
+
+   box-sizing: border-box;
+    padding: 30px;
+    background-color: #23a455;
+    display: flex;
+    justify-content: space-between;
+}
+.how-it-works-page .footer-img{
+    cursor: pointer;
+}
+.how-it-works-page .a-1:hover{
+cursor: pointer;
+background-color: #fff;
+opacity: .6;
+}
+.how-it-works-page .a-2:hover{
+cursor: pointer;
+background-color: #fff;
+opacity: .6;
+}
+.how-it-works-page .a-3:hover{
+cursor: pointer;
+background-color: #fff;
+opacity: .6;
+}
+.how-it-works-page .a-4:hover{
+cursor: pointer;
+background-color: #fff;
+opacity: .6;
+}
+.how-it-works-page .footer-para{
+    font-size: 12px;
+    color: white;
+        font-family: "Roboto", sans-serif;
+ padding: 30px;
+}
+.how-it-works-page .footer-div2{
+    padding: 30px;;
+}
+.how-it-works-page .footer-para a{
+    cursor: pointer;
+
+}
+.how-it-works-page .footer-para a:hover{
+    opacity: .6;
+color: #fff;
+}
+.how-it-works-page .budget-image{
+    text-align: end;
+    width: 950px;
+    margin-top: 10px;;
+}
+.how-it-works-page .column-span{
+    color: white;
+    font-family: "Roboto", sans-serif;
+ 
+    font-size: 16px;
+}
+.how-it-works-page .col-para{
+    font-size: 14px;
+    color: white;
+    font-family: "Roboto", sans-serif;
+
+ 
+}
+.how-it-works-page .explore h6{
+    font-size: 17px;
+    font-weight: bold;
+    color: white;
+    font-family: "Roboto", sans-serif;
+}
+.how-it-works-page .home-page{
+    box-sizing: border-box;
+cursor: pointer;
+}
+.how-it-works-page .home-page ul li{
+    color: white;
+       font-family: "Roboto", sans-serif;
+       font-size: 14px;
+       margin-bottom: 10px;
+}
+.how-it-works-page .social-icons {
+  display: flex;
+  gap: 14px;
+  margin-top: 15px;
+}
+
+.how-it-works-page .social-icons a {
+  width: 40px;
+  height: 40px;
+  background-color: #65c38d;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.how-it-works-page .social-icons svg {
+  width: 19px;
+  height: 19px;
+  fill: white;
+}

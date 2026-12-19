@@ -1,0 +1,933 @@
+.welcome-page * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 0;
+}
+/* Header */
+
+.welcome-page .head1 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    z-index: 1999;
+    background-color: white;
+    display: flex;
+     padding-left: 30px;
+    padding-right: 30px;
+    box-sizing: border-box;
+}
+
+.welcome-page .div1 {
+    height: 70px;
+
+}
+
+.welcome-page .tag img {
+    width: 180px;
+    height: 30px;
+    cursor: pointer;
+}
+
+.welcome-page .head {
+    width: 230px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+/* Div 2 */
+
+.welcome-page .div2 {
+    width: 935px;
+    height: 70px;
+    box-sizing: border-box;
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+
+.welcome-page li {
+    list-style-type: none;
+}
+
+.welcome-page ul {
+    display: flex;
+    justify-content: flex-end;
+   
+}
+.welcome-page .container3 ul {
+    justify-content: center;
+}
+.welcome-page .a {
+    font-family: Roboto, sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: #23a455;
+    margin-right: 30px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.welcome-page .a:hover {
+    color: rgb(206, 202, 202);
+}
+
+.welcome-page .b {
+    font-family: Roboto, sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: #23a455;
+    margin-right: 30px;
+    cursor: pointer;
+    transition: 0.4s;
+    text-decoration: none;
+}
+
+.welcome-page .b:hover {
+    color: rgb(206, 202, 202);
+}
+
+.welcome-page .c {
+    font-family: "Roboto", sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: #23a455;
+    margin-right: 49px;
+    cursor: pointer;
+    transition: 0.4s;
+    text-decoration: none;
+}
+
+.welcome-page .c:hover {
+    color: rgb(206, 202, 202);
+}
+
+.welcome-page .d {
+    font-family: Roboto, sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: #23a455;
+    margin-right: 25px;
+    cursor: pointer;
+    transition: 0.4s;
+    text-decoration: none;
+}
+
+.welcome-page .d:hover {
+    color: rgb(206, 202, 202);
+}
+
+.welcome-page .e {
+    font-family: Roboto, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: #23a455;
+    border: 1px solid #23a455;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    box-sizing: border-box;
+    border-radius: 70px;
+    margin-right: 12px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.welcome-page .e:hover {
+    background-color: rgb(223, 220, 220);
+}
+
+.welcome-page .f {
+    font-family: Roboto, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    background-color: #23a455;
+    border: 1px solid #23a455;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    box-sizing: border-box;
+    border-radius: 70px;
+    color: white;
+    margin-right: 15px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.welcome-page .f:hover {
+    background-color: rgb(231, 227, 227);
+    color: #23a455;
+}
+
+/* Main Content */
+
+.welcome-page .container2 {
+    box-sizing: border-box;
+   
+}
+
+.welcome-page .info {
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 15px;
+    box-sizing: border-box;
+    z-index: 1;
+
+}
+
+.welcome-page .href {
+    height: 48px;
+    text-align: center;
+    font-family: Roboto, sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    overflow-wrap: break-word;
+    /* position: relative; */
+    color: #23a455;
+    margin-bottom: 15px;
+}
+
+.welcome-page .html {
+    font-family: Roboto, sans-serif;
+    height: 27px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.welcome-page .button1 {
+    font-family: freight-sans-pro, sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    background-color: #8b4dfe;
+    padding-bottom: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 15px;
+    border-radius: 50px;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+.welcome-page .button1:hover {
+    background-color: rgb(99, 45, 201);
+    transform: scale(1.1, 1.1);
+    transition: 0.4s;
+}
+
+.welcome-page .center {
+    text-align: center;
+    padding: 15px;
+}
+
+.welcome-page .smal2 {
+    font-family: Roboto, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #23a455;
+    z-index: 0;
+}
+
+.welcome-page .image2 {
+    width: 20%;
+}
+
+.welcome-page .image2 img {
+    height: 329.854px;
+    margin-left: 50px;
+    width: 192px;
+}
+
+/* Container 3 */
+
+.welcome-page .container3 {
+    margin-top: 14px;
+    box-sizing: border-box;
+}
+
+.welcome-page .newdiv1 {
+    box-sizing: border-box;
+    display: flex;
+    margin-top: 10px;
+    background: linear-gradient(white, #23a455);
+}
+
+.welcome-page .newparent {
+    width: 60%;
+    justify-content: center;
+}
+
+.welcome-page .olddiv2 {
+    width: 86px;
+    height: 174px;
+}
+
+.welcome-page .olddiv2 img {
+    height: 180px;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.welcome-page .imagesbox {
+    width: 830px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.welcome-page .images5 img {
+    width: 281px;
+    height: 195px;
+}
+
+.welcome-page .head2 {
+    font-family: Roboto, sans-serif;
+    color: white;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.welcome-page p {
+    font-size: 18px;
+    font-family: Roboto, sans-serif;
+    color: white;
+}
+
+.welcome-page .btn {
+    color: #23a455;
+    border: none;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 25px;
+    padding-right: 25px;
+    border-radius: 50px;
+    margin-top: 25px;
+    font-weight: 600;
+    background-color: white;
+}
+
+.welcome-page .btn:hover {
+    background-color: rgb(231, 227, 227);
+}
+
+.welcome-page .btndiv {
+    text-align: left;
+}
+
+/* Big Div */
+
+.welcome-page .big-div {
+    display: flex;
+    padding-top: 20px;
+    justify-content: center;
+    background: linear-gradient(#23a455);
+}
+
+.welcome-page .head-div {
+    width: 365px;
+    height: 261px;
+}
+
+.welcome-page .p-div {
+    width: 550px;
+    height: 171px;
+}
+
+.welcome-page .small-head {
+    font-size: 30px;
+    font-weight: 600;
+    color: #23a455;
+    box-sizing: border-box;
+    font-family: Roboto, sans-serif;
+}
+
+.welcome-page .small-div {
+    width: 245px;
+}
+
+.welcome-page .head4-div h4 {
+    font-size: 20px;
+    font-weight: 500;
+    color: #23a455;
+    font-family: Roboto, sans-serif;
+    width: 188px;
+    text-align: center;
+}
+
+.welcome-page .small-image-div img {
+    width: 120px;
+    height: 119px;
+}
+
+.welcome-page .small-image-div {
+    width: 188px;
+    height: 119px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.welcome-page .aaa {
+    width: 208px;
+    height: 218px;
+    box-sizing: border-box;
+}
+
+.welcome-page .second-img img {
+    width: 173px;
+}
+
+.welcome-page .Body-div {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+
+.welcome-page .body2-div {
+    display: flex;
+}
+
+.welcome-page .Div-Button button {
+    border: none;
+    border: 1px solid #23a455;
+    color: #23a455;
+    background-color: white;
+    font-weight: 500;
+    font-size: 14px;
+    padding: 15px 30px;
+    cursor: pointer;
+    border-radius: 100px;
+}
+
+.welcome-page .Div-Button {
+    text-align: center;
+}
+
+.welcome-page .Div-Button button:hover {
+    background-color: rgb(231, 227, 227);
+}
+
+.welcome-page .head-container h2 {
+    color: #23a455;
+    font-size: 30px;
+    font-weight: 600;
+    font-family: Roboto, sans-serif;
+}
+
+.welcome-page .head-container {
+    width: 342px;
+}
+
+.welcome-page .span-div {
+    width: 342px;
+}
+
+.welcome-page .span-div span {
+    color: #23a455;
+    font-size: 18px;
+}
+
+.welcome-page .Apple-img img {
+    width: 151px;
+    height: 50px;
+    cursor: pointer;
+}
+
+.welcome-page .Apple-img {
+    width: 151px;
+}
+
+.welcome-page .Apple-img2 img {
+    width: 151px;
+    cursor: pointer;
+}
+
+.welcome-page .little-div {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    width: 342px;
+    box-sizing: border-box;
+}
+
+.welcome-page .laptop-img {
+    width: 365px;
+}
+
+.welcome-page .iphone-img {
+    width: 159px;
+}
+
+.welcome-page .android-img {
+    width: 132px;
+}
+
+/* Other Sections */
+
+.welcome-page .biggggggg-div {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+    background-color: #d5ffdf;
+    padding: 30px 30px 0px 30px;
+    box-sizing: border-box;
+}
+
+.welcome-page .img-div3 {
+    display: flex;
+    box-sizing: border-box;
+}
+
+.welcome-page .again-head h2 {
+    font-size: 30px;
+    font-weight: 600;
+    font-family: Roboto, sans-serif;
+    color: #007cef;
+}
+
+.welcome-page .again-head span {
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    color: #007cef;
+}
+
+.welcome-page .again-head span:hover {
+    text-decoration: underline;
+}
+
+.welcome-page .again-head {
+    display: flex;
+    justify-content: space-between;
+}
+
+.welcome-page .again-span span {
+    font-family: "Roboto", sans-serif;
+    font-size: 18px;
+    color: #007cef;
+}
+
+.welcome-page .again-div {
+    padding: 30px 30px 0px 30px;
+    background-color: #b0efff;
+}
+
+.welcome-page .com1 {
+    width: 264px;
+    height: 210px;
+    box-sizing: border-box;
+    padding: 0px 15px;
+}
+
+.welcome-page .com1-span span {
+    font-family: "Roboto", sans-serif;
+    font-size: 12px;
+    margin-top: 20px;
+    color: #505050;
+}
+
+.welcome-page .com1-span {
+    box-sizing: border-box;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.welcome-page .diver h3 a {
+    width: 218px;
+    height: 90px;
+    color: #007cef;
+    font-family: Roboto, sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.welcome-page .diver h3 {
+    box-sizing: border-box;
+    margin-top: 10px;
+}
+
+.welcome-page .sp {
+    font-family: Roboto, sans-serif;
+    font-size: 12px;
+    color: #505050;
+}
+
+.welcome-page .sp-div {
+    margin-top: 7px;
+}
+
+.welcome-page .a-div {
+    text-align: end;
+}
+
+.welcome-page .a-div a {
+    color: #007cef;
+    font-size: 12px;
+    font-weight: 500;
+    font-family: Roboto, sans-serif;
+    cursor: pointer;
+}
+
+.welcome-page .com1 {
+    padding-left: 30px;
+    padding-right: 30px;
+    background-color: white;
+}
+
+.welcome-page .b-div a {
+    color: #007cef;
+    font-size: 12px;
+    font-weight: 500;
+    font-family: Roboto, sans-serif;
+    cursor: pointer;
+}
+
+.welcome-page .b-div {
+    text-align: end;
+    margin-top: 65px;
+}
+
+.welcome-page .c-div {
+    margin-top: 20px;
+    text-align: end;
+}
+
+.welcome-page .c-div a {
+    color: #007cef;
+    font-size: 12px;
+    font-weight: 500;
+    font-family: Roboto, sans-serif;
+    cursor: pointer;
+}
+
+.welcome-page .coms-div {
+    display: flex;
+    background-color: #b0efff;
+    justify-content: space-between;
+    padding: 0px 30px 30px 30px;
+    margin-top: 30px;
+}
+
+.welcome-page .d-div {
+    margin-top: 42px;
+    text-align: end;
+}
+
+.welcome-page .d-div a {
+    color: #007cef;
+    font-size: 12px;
+    font-weight: 500;
+    font-family: Roboto, sans-serif;
+    cursor: pointer;
+}
+
+.welcome-page .dd-div {
+    margin-top: 38px;
+    text-align: end;
+}
+
+.welcome-page .dd-div a {
+    color: #007cef;
+    font-size: 12px;
+    font-weight: 500;
+    font-family: Roboto, sans-serif;
+    cursor: pointer;
+}
+
+.welcome-page .d22 {
+    background-color: #b0efff;
+}
+
+.welcome-page .again-div2 {
+    padding: 30px 30px 0px 30px;
+}
+
+.welcome-page .s11 {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 50px;
+    padding-right: 50px;
+    margin-top: 30px;
+}
+
+.welcome-page .com2 {
+    background: linear-gradient(#b0efff);
+    height: 220px;
+}
+
+.welcome-page .e-div a {
+    color: #007cef;
+    font-size: 12px;
+    font-weight: 500;
+    font-family: Roboto, sans-serif;
+    cursor: pointer;
+}
+
+.welcome-page .e-div {
+    margin-top: 57px;
+    text-align: end;
+}
+
+.welcome-page .f-div {
+    margin-top: 38px;
+    text-align: end;
+}
+
+.welcome-page .f-div a {
+    color: #007cef;
+    font-size: 12px;
+    font-weight: 500;
+    font-family: Roboto, sans-serif;
+    cursor: pointer;
+}
+
+.welcome-page .n-div a {
+    color: #007cef;
+    font-size: 12px;
+    font-weight: 500;
+    font-family: Roboto, sans-serif;
+    cursor: pointer;
+}
+
+.welcome-page .n-div {
+    margin-top: 20px;
+    text-align: end;
+}
+
+.welcome-page .img11 {
+    width: 163px;
+    cursor: pointer;
+}
+
+.welcome-page .img11 img {
+    width: 130px;
+}
+
+.welcome-page .img12 {
+    cursor: pointer;
+    width: 163px;
+}
+
+.welcome-page .img12 img {
+    width: 97px;
+}
+
+.welcome-page .img13 img {
+    width: 113px;
+    cursor: pointer;
+}
+
+/* Bottom Content */
+
+.welcome-page .div-15 {
+    display: flex;
+    margin-top: 100px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.welcome-page .right {
+    text-align: end;
+}
+
+.welcome-page .middle {
+    text-align: center;
+}
+
+.welcome-page .ppp {
+    color: black;
+    width: 500px;
+    font-family: "Roboto", Sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.welcome-page .sss1 {
+    width: 165px;
+    font-family: "Roboto", Sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.welcome-page .ddd-big {
+    width: 500px;
+}
+
+.welcome-page .ooo {
+    display: flex;
+    justify-content: center;
+}
+
+.welcome-page .again-div3 {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.welcome-page .div17 {
+    margin-top: 25px;
+}
+
+.welcome-page #another-div-big {
+    background-color: #d5ffdf;
+    height: 280px;
+    cursor: pointer;
+}
+
+.welcome-page .started h2 {
+    font-family: 'Roboto';
+    color: rgb(57, 163, 98);
+    font-weight: 600;
+    font-size: 35px;
+}
+
+.welcome-page .started {
+    padding: 35px 35px 0px 35px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.welcome-page .sign-up {
+    text-align: center;
+    box-sizing: border-box;
+    width: 1140px;
+    margin-top: 20px;
+}
+
+.welcome-page .sign-up button {
+    border: none;
+    padding-left: 80px;
+    padding-right: 80px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border-radius: 50px;
+    background-color: #8b4dfe;
+    color: white;
+    font-family: "Roboto", Sans-serif;
+    box-sizing: border-box;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.welcome-page .btn-sign {
+    cursor: pointer;
+}
+
+.welcome-page .sign-up button:hover {
+    background-color: rgb(99, 45, 201);
+    transform: scale(1.1, 1.1);
+    transition: 0.4s;
+}
+
+/* Lists */
+
+.welcome-page .home-page {
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.welcome-page .ul-li-2 {
+    margin-top: 20px;
+    box-sizing: border-box;
+}
+
+.welcome-page .li-1 {
+    color: #23a455;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Roboto", Sans-serif;
+}
+
+.welcome-page .li-2 {
+    color: #23a455;
+    font-size: 22px;
+    font-weight: 400;
+    margin-left: 10px;
+}
+
+.welcome-page .li-3 {
+    color: #23a455;
+    font-size: 22px;
+    font-weight: 400;
+    margin-left: 10px;
+}
+
+.welcome-page .budget-image {
+    text-align: end;
+    width: 950px;
+    margin-top: 10px;
+}
+
+/* Footer */
+
+.welcome-page .column-span {
+    color: white;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+}
+
+.welcome-page .col-para {
+    font-size: 14px;
+}
+
+.welcome-page .explore h6 {
+    font-size: 17px;
+    font-weight: bold;
+    color: white;
+    font-family: "Roboto", sans-serif;
+}
+
+.welcome-page .home-page ul li {
+    color: white;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.welcome-page .footer-div {
+    box-sizing: border-box;
+    padding: 30px;
+    background-color: #23a455;
+    display: flex;
+    justify-content: space-between;
+}
+
+.welcome-page .footer-img {
+    cursor: pointer;
+}
+
+.welcome-page .a-1:hover,
+.welcome-page .a-2:hover,
+.welcome-page .a-3:hover,
+.welcome-page .a-4:hover {
+    cursor: pointer;
+    background-color: #fff;
+    opacity: .6;
+}
+
+.welcome-page .footer-para {
+    font-size: 12px;
+    padding: 30px;
+}
+
+.welcome-page .footer-div2 {
+    padding: 30px;
+}
+
+.welcome-page .footer-para a {
+    cursor: pointer;
+}
+
+.welcome-page .footer-para a:hover {
+    opacity: .6;
+    color: #fff;
+}

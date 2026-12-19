@@ -1,0 +1,464 @@
+.What_you_div *{
+    margin: 0px;
+    padding: 0px;
+}
+.What_you_div .head1 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: #23a455
+}
+.What_you_div .container{
+    position: sticky;
+}
+.What_you_div .div1{
+    height: 70px;
+}
+.What_you_div .head1{
+    height: 70px;
+    padding-left: 30px;
+    padding-right: 30px;
+    display: flex;
+    box-sizing: border-box;
+}
+.What_you_div .tag img{
+    width: 180px;
+    height: 30px;
+    cursor: pointer;
+}
+.What_you_div .head{
+    width: 230px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+/* div 2 */
+.What_you_div .div2{
+    width: 935px;
+    height: 70px;
+    box-sizing: border-box;
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+.What_you_div li{
+    list-style-type: none;
+}
+.What_you_div ul{
+    display: flex;
+    justify-content: flex-end;
+    /* position: relative; */
+}
+.What_you_div .a{
+    font-family: Roboto, sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: white;
+    margin-right: 30px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.4s;
+}
+.What_you_div .a:hover{
+    color: rgb(206, 202, 202)
+}
+.What_you_div .b{
+    font-family: Roboto, sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: #b7b7b7;
+    margin-right: 30px;
+    cursor: pointer;
+    transition: 0.4s;
+    text-decoration: none;
+}
+.What_you_div .b:hover{
+    color: rgb(206, 202, 202)
+}
+.What_you_div .c{
+    font-family: "Roboto", sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color:white;
+    margin-right: 49px;
+    cursor: pointer;
+    transition: 0.4s;
+    text-decoration: none;
+}
+.What_you_div .c:hover{
+    color: rgb(206, 202, 202)
+}
+.What_you_div .d{
+    font-family: Roboto, sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color:white;
+    margin-right: 25px;
+    cursor: pointer;
+    transition: 0.4s;
+    text-decoration: none;
+}
+.What_you_div .d:hover{
+    color: rgb(206, 202, 202)
+}
+.What_you_div .e{
+    font-family: Roboto, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color:white;
+    border: 1px solid white;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    box-sizing: border-box;
+    border-radius: 70px;
+    margin-right: 12px;
+    cursor: pointer;
+    text-decoration: none;
+}
+.What_you_div .e:hover{
+    background-color: rgb(223, 220, 220)
+}
+.What_you_div .f{
+    font-family: Roboto, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    background-color: white;
+    border: 1px solid rgb(57, 163, 98);
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    box-sizing: border-box;
+    border-radius: 70px;
+    color: rgb(57, 163, 98);
+    margin-right: 15px;
+    cursor: pointer;
+    text-decoration: none;
+}
+.What_you_div .f:hover{
+    background-color: rgb(231, 227, 227);
+    color:rgb(57, 163, 98)
+}
+.What_you_div #second-div {
+    padding-left: 30px;
+    padding-right: 30px;
+    background-color: #23a455;
+    box-sizing: border-box;
+    padding-bottom: 30px;
+    padding-top: 40px;
+}
+.What_you_div #second-div div h1 {
+    color: white;
+    font-family: "Roboto", Sans-serif;
+    font-size: 42px;
+    font-weight: 600;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+.What_you_div #second-div div p {
+    color: white;
+    font-family: "Roboto", Sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    box-sizing: border-box;
+}
+.What_you_div #second-div2 {
+    text-align: center;
+    margin-top: 10px;
+    box-sizing: border-box;
+}
+.What_you_div .img2{
+    text-align: center;
+    width: 250px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.What_you_div .h_1 h3{
+    color: #23a455;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: "Roboto", Sans-serif;
+}
+.What_you_div .h_1{
+    width: 250px;
+    text-align: center;
+}
+.What_you_div .img3 img{
+    width: 174px;
+}
+.What_you_div .img3{
+    width: 250px;
+    text-align: center;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.What_you_div .third_div{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    margin-top: 20px;
+}
+.What_you_div .p1{
+    width: 250px;
+    text-align: center;
+}
+.What_you_div .p1 p{
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: black;
+}
+.What_you_div .span1{
+    color:#9b51e0;
+    cursor: pointer;
+}
+.What_you_div .span1:hover{
+    text-decoration: underline;
+}
+.What_you_div .h1_div{
+    text-align: center;
+}
+.What_you_div .h1_div h1{
+    font-family: "Roboto", sans-serif;
+    font-size: 42px;
+    font-weight: 600;
+    color: #23a455;
+    padding: 30px;
+}
+.What_you_div .btn{
+    padding-left: 80px;
+    padding-right: 80px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    font-family: "freight-sans-pro", Sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #ffffff;
+    background-color: #8b4dfe;
+    border-radius: 40px 40px 40px 40px;
+    border: none;
+}
+.What_you_div .btn:hover{
+    transform: scale(1.1);
+    transition: .3s;
+    background-color: #6527d8;
+}
+.What_you_div .h_3{
+    width: 510px;
+    color: #23a455;
+    font-size: 30px;
+    font-weight: 600;
+    font-family: "Roboto", sans-serif;
+}
+.What_you_div .p_2{
+    width: 510px;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    margin-top: 20px;
+    color: black;
+}
+.What_you_div .h_4{
+    font-family: "Roboto", Sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1.2em;
+    width: 225px;
+    margin-top: 30px;
+}
+.What_you_div .span_2{
+    font-size: 12px;
+    font-weight: bold;
+}
+.What_you_div .div_4{
+    display: flex;
+    justify-content: space-around;
+    background-color: #f2fff6;
+    margin-top: 50px;
+    box-sizing: border-box;
+    padding: 30px 30px 0px 30px;
+    height: 302px;
+    box-sizing: border-box;
+}
+.What_you_div .div_5{
+    display: flex;
+    justify-content: space-around;
+    background-color: #d5ffdf;
+    height: 302px;
+    box-sizing: border-box;
+    padding: 30px 30px 0px 30px;
+    box-sizing: border-box;
+}
+.What_you_div .div_6{
+    display: flex;
+    justify-content: space-around;
+    background-color: #f2fff6;
+    height: 302px;
+    box-sizing: border-box;
+    padding: 30px 30px 0px 30px;
+    box-sizing: border-box;
+}
+.What_you_div .started h2{
+    font-family: 'Roboto';
+    color:rgb(57, 163, 98);
+    font-weight: 600;
+    font-size: 35px;
+}
+.What_you_div .started{
+    padding:35px 35px 0px 35px;
+    text-align: center;
+    box-sizing: border-box;
+}
+.What_you_div .sign-up{
+    text-align: center;
+    box-sizing: border-box;
+    width: 1140px;
+    margin-top: 20px;
+}
+.What_you_div .sign-up button{
+    border: none;
+    padding-left: 80px;
+    padding-right: 80px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border-radius: 50px;
+    background-color: #8b4dfe;
+}
+.What_you_div .btn-sign{
+    cursor: pointer;
+}
+.What_you_div .sign-up button {
+    color: white;
+    font-family: "Roboto", Sans-serif;
+    box-sizing: border-box;
+    font-size: 17px;
+    font-weight: 600;
+}
+.What_you_div .sign-up button:hover{
+    background-color: rgb(99, 45, 201);
+}
+.What_you_div .sign-up button:hover{
+    transform: scale(1.1, 1.1);
+    transition: 0.4s;
+}
+.What_you_div .ul-li-2{
+    margin-top: 10px;;
+    box-sizing: border-box;
+}
+.What_you_div .li-1{
+    color:#23a455;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Roboto", Sans-serif;
+}
+.What_you_div .li-2{
+    color:#23a455;
+    font-size: 22px;
+    font-weight: 400;
+    margin-left: 10px;
+}
+.What_you_div .li-3{
+    color:#23a455;
+    font-size: 22px;
+    font-weight: 400;
+    margin-left: 10px;
+}
+.What_you_div .footer-div{
+    box-sizing: border-box;
+    padding: 30px;
+    background-color: #23a455;
+    display: flex;
+    justify-content: space-between;
+}
+.What_you_div .footer-img{
+    cursor: pointer;
+}
+.What_you_div .a-1:hover{
+    cursor: pointer;
+    background-color: #fff;
+    opacity: .6;
+}
+.What_you_div .a-2:hover{
+    cursor: pointer;
+    background-color: #fff;
+    opacity: .6;
+}
+.What_you_div .a-3:hover{
+    cursor: pointer;
+    background-color: #fff;
+    opacity: .6;
+}
+.What_you_div .a-4:hover{
+    cursor: pointer;
+    background-color: #fff;
+    opacity: .6;
+}
+.What_you_div .footer-para{
+    font-size: 12px;
+    color: white;
+    font-family: "Roboto", sans-serif;
+    padding: 30px;
+}
+.What_you_div .footer-div2{
+    padding: 30px;;
+}
+.What_you_div .footer-para a{
+    cursor: pointer;
+}
+.What_you_div .footer-para a:hover{
+    opacity: .6;
+    color: #fff;
+}
+.What_you_div .budget-image{
+    text-align: end;
+    width: 950px;
+    margin-top: 10px;;
+}
+.What_you_div .column-span{
+    color: white;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+}
+.What_you_div .col-para{
+    font-size: 14px;
+    color: white;
+    font-family: "Roboto", sans-serif;
+}
+.What_you_div .explore h6{
+    font-size: 17px;
+    font-weight: bold;
+    color: white;
+    font-family: "Roboto", sans-serif;
+}
+.What_you_div .home-page{
+    box-sizing: border-box;
+    cursor: pointer;
+}
+.What_you_div .home-page ul li{
+    color: white;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+.What_you_div .social-icons {
+    display: flex;
+    gap: 14px;
+    margin-top: 15px;
+}
+.What_you_div .social-icons a {
+    width: 40px;
+    height: 40px;
+    background-color: #65c38d;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+.What_you_div .social-icons svg {
+    width: 19px;
+    height: 19px;
+    fill: white;
+}

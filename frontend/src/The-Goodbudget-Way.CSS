@@ -1,0 +1,306 @@
+.goodbudget-way-page * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Roboto, sans-serif;
+}
+
+/* Header */
+
+.goodbudget-way-page .head1 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    z-index: 1000;
+    background-color: #007CEF;
+    padding: 0 30px;
+    display: flex;
+}
+
+.goodbudget-way-page .container {
+    height: 70px;
+}
+
+.goodbudget-way-page .div1 {
+    height: 70px;
+}
+
+.goodbudget-way-page .head {
+    width: 230px;
+    padding-top: 20px;
+}
+
+.goodbudget-way-page .tag img {
+    width: 180px;
+    height: 30px;
+}
+
+.goodbudget-way-page .div2 {
+    flex: 1;
+    padding-top: 24px;
+}
+
+.goodbudget-way-page li {
+    list-style: none;
+}
+
+.goodbudget-way-page ul {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.goodbudget-way-page .a{
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    margin-right: 30px;
+    text-decoration: none;
+    cursor: pointer;
+}
+.goodbudget-way-page .b{
+        color: white;
+    font-size: 16px;
+    font-weight: 500;
+    margin-right: 30px;
+    text-decoration: none;
+    cursor: pointer;
+}
+.goodbudget-way-page .c {
+    color: #b7b7b7;
+    font-size: 16px;
+    font-weight: 500;
+    margin-right: 30px;
+    text-decoration: none;
+    cursor: pointer;
+    color: #b7b7b7;
+
+    
+}
+
+.goodbudget-way-page .d,
+.goodbudget-way-page .e,
+.goodbudget-way-page .f {
+    font-size: 13px;
+    font-weight: 600;
+    margin-right: 20px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.goodbudget-way-page .e {
+    border: 1px solid white;
+    padding: 10px 22px;
+    border-radius: 30px;
+}
+
+.goodbudget-way-page .f {
+    background-color: white;
+    color: #007CEF;
+    padding: 10px 22px;
+    border-radius: 30px;
+}
+
+/* Hero Section */
+
+.goodbudget-way-page .gb-hero {
+    background-color: #007CEF !important;
+    color: white;
+    text-align: center;
+    padding: 100px 30px 90px;
+}
+
+.goodbudget-way-page .gb-hero h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.goodbudget-way-page .gb-hero p {
+    font-size: 21px;
+    margin-top: 20px;
+}
+
+.goodbudget-way-page .gb-hero button {
+    background-color: white;
+    color: #007CEF;
+    border: none;
+    border-radius: 40px;
+    padding: 15px 40px;
+    font-size: 17px;
+    font-weight: 600;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+/* Introduction */
+
+.goodbudget-way-page .gb-intro {
+    text-align: center;
+    padding: 70px 30px;
+}
+
+.goodbudget-way-page .gb-intro h2 {
+    color: #007CEF;
+    font-size: 36px;
+}
+
+.goodbudget-way-page .gb-intro p {
+    max-width: 750px;
+    margin: 20px auto 0;
+    font-size: 19px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Cards */
+
+.goodbudget-way-page .gb-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px 50px 80px;
+}
+
+.goodbudget-way-page .gb-card {
+    width: 350px;
+    padding: 35px 25px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.goodbudget-way-page .gb-card h2 {
+    color: #007CEF;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.goodbudget-way-page .gb-card p {
+    font-size: 17px;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* Bottom Section */
+
+.goodbudget-way-page .gb-bottom {
+    background-color: #007CEF !important;
+    color: white;
+    text-align: center;
+    padding: 70px 30px;
+}
+
+.goodbudget-way-page .gb-bottom h2 {
+    font-size: 35px;
+}
+
+.goodbudget-way-page .gb-bottom p {
+    font-size: 19px;
+    margin-top: 15px;
+}
+
+.goodbudget-way-page .gb-bottom button {
+    background-color: white;
+    color: #007CEF;
+    border: none;
+    border-radius: 40px;
+    padding: 15px 40px;
+    font-size: 17px;
+    margin-top: 25px;
+    cursor: pointer;
+}
+
+/* Footer Top */
+
+.goodbudget-way-page .footer-top {
+    background-color: #007CEF;
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 60px;
+    color: white;
+    font-family: Roboto, sans-serif;
+    gap: 25px;
+}
+
+.goodbudget-way-page .footer-top ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.goodbudget-way-page .footer-top li {
+    margin-bottom: 12px;
+    cursor: pointer;
+}
+
+.goodbudget-way-page .footer-top .col-para {
+    max-width: 300px;
+    line-height: 1.7;
+}
+
+.goodbudget-way-page .footer-top .social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.goodbudget-way-page .footer-top .social-icons svg {
+    width: 24px;
+    height: 24px;
+    fill: white;
+}
+
+/* Footer */
+
+.goodbudget-way-page .gb-footer {
+    background-color: #007CEF !important;
+    padding: 30px;
+    text-align: center;
+}
+
+.goodbudget-way-page .footer-div2W {
+    padding: 20px 30px;
+}
+
+.goodbudget-way-page .footer-para {
+    color: white;
+    font-family: Roboto, sans-serif;
+    font-size: 12px;
+    line-height: 1.8;
+    text-align: justify;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.goodbudget-way-page .footer-para a {
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.goodbudget-way-page .footer-para a:hover {
+    opacity: 0.7;
+}
+
+/* Responsive */
+
+@media (max-width: 800px) {
+    .goodbudget-way-page .div2 {
+        display: none;
+    }
+
+    .goodbudget-way-page .gb-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .goodbudget-way-page .gb-card {
+        width: 100%;
+    }
+
+    .goodbudget-way-page .gb-hero h1 {
+        font-size: 35px;
+    }
+}

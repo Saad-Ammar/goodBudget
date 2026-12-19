@@ -1,0 +1,556 @@
+.Login_div * {
+    margin: 0px;
+    padding: 0px;
+}
+
+.Login_div .head1 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: #23a455;
+}
+
+.Login_div .div1 {
+    height: 70px;
+}
+
+.Login_div .head1 {
+    height: 70px;
+    padding-left: 30px;
+    padding-right: 30px;
+    display: flex;
+    box-sizing: border-box;
+}
+
+.Login_div .tag img {
+    width: 180px;
+    height: 30px;
+    cursor: pointer;
+}
+
+.Login_div .head {
+    width: 230px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+/* Div 2 */
+
+.Login_div .div2 {
+    width: 935px;
+    height: 70px;
+    box-sizing: border-box;
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+
+.Login_div li {
+    list-style-type: none;
+}
+
+.Login_div ul {
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+}
+
+.Login_div .a {
+    font-family: Roboto, sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: white;
+    margin-right: 30px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.Login_div .a:hover {
+    color: rgb(206, 202, 202);
+}
+
+.Login_div .b {
+    font-family: Roboto, sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: white;
+    margin-right: 30px;
+    cursor: pointer;
+    transition: 0.4s;
+    text-decoration: none;
+}
+
+.Login_div .b:hover {
+    color: rgb(206, 202, 202);
+}
+
+.Login_div .c {
+    font-family: "Roboto", sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: white;
+    margin-right: 49px;
+    cursor: pointer;
+    transition: 0.4s;
+    text-decoration: none;
+}
+
+.Login_div .c:hover {
+    color: rgb(206, 202, 202);
+}
+
+.Login_div .d {
+    font-family: Roboto, sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: white;
+    margin-right: 25px;
+    cursor: pointer;
+    transition: 0.4s;
+    text-decoration: none;
+}
+
+.Login_div .d:hover {
+    color: rgb(206, 202, 202);
+}
+
+.Login_div .e {
+    font-family: Roboto, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: white;
+    border: 1px solid white;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    box-sizing: border-box;
+    border-radius: 70px;
+    margin-right: 12px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.Login_div .e:hover {
+    background-color: rgb(223, 220, 220);
+}
+
+.Login_div .f {
+    font-family: Roboto, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    background-color: white;
+    border: 1px solid rgb(57, 163, 98);
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    box-sizing: border-box;
+    border-radius: 70px;
+    color: rgb(57, 163, 98);
+    margin-right: 15px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.Login_div .f:hover {
+    background-color: rgb(231, 227, 227);
+    color: rgb(57, 163, 98);
+}
+
+.Login_div #second-div {
+    padding-left: 30px;
+    padding-right: 30px;
+    background-color: #23a455;
+    box-sizing: border-box;
+    padding-bottom: 30px;
+    padding-top: 40px;
+}
+
+.Login_div #second-div div h1 {
+    color: white;
+    font-family: "Roboto", Sans-serif;
+    font-size: 42px;
+    font-weight: 600;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+
+.Login_div #second-div div p {
+    color: white;
+    font-family: "Roboto", Sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    box-sizing: border-box;
+}
+
+.Login_div #second-div2 {
+    text-align: center;
+    margin-top: 10px;
+    box-sizing: border-box;
+}
+
+.Login_div .h_2 {
+    text-align: center;
+    background-color: #8b43ff;
+    box-sizing: border-box;
+    padding: 7px;
+    width: 430px;
+}
+
+.Login_div .h_2 h2 {
+    font-size: 30px;
+    font-weight: 500;
+    color: #ffffff;
+    font-family: "Roboto", Sans-serif;
+}
+
+.Login_div .form1 {
+    padding: 30px;
+    box-sizing: border-box;
+    width: 430px;
+    background-color: #EFE4FF;
+}
+
+.Login_div #label1 {
+    display: block;
+    text-transform: uppercase;
+    font-family: "Roboto", Sans-serif;
+    cursor: pointer;
+}
+
+.Login_div #email {
+    padding: 10px 15px 10px 15px;
+    width: 337px;
+    border: 1px solid black;
+    background-color: #ffffff;
+    font-size: 15px;
+}
+
+.Login_div #email:active {
+    border: 2px solid rgb(206, 202, 202);
+}
+
+.Login_div #label2 {
+    display: block;
+    text-transform: uppercase;
+    font-family: "Roboto", Sans-serif;
+    cursor: pointer;
+}
+
+.Login_div #password {
+    padding: 10px 15px 10px 15px;
+    width: 337px;
+    border: 1px solid black;
+    background-color: #ffffff;
+    font-size: 15px;
+}
+
+.Login_div #label3 {
+    font-family: "Roboto", Sans-serif;
+}
+
+.Login_div #form_head button {
+    background-color: #8b43ff;
+    font-family: "freight-sans-pro", Sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 12px 80px 12px 80px;
+    border-radius: 50px 50px 50px 50px;
+    border: none;
+    color: white;
+    display: block;
+    margin: auto;
+    margin-top: 10px;
+}
+
+.Login_div #form_head button:hover {
+    transform: scale(1.1);
+    transition: .3s;
+    background-color: #6527d8;
+}
+
+.Login_div .a_tag a {
+    color: #8b43ff;
+    cursor: pointer;
+    font-family: "freight-sans-pro", Sans-serif;
+}
+
+.Login_div .a_tag {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.Login_div .main_form_div {
+    margin-top: 50px;
+}
+
+.Login_div #errorMessage {
+    font-family: "freight-sans-pro", Sans-serif;
+}
+
+.Login_div #errorMessage2 {
+    font-family: "freight-sans-pro", Sans-serif;
+}
+
+.Login_div #errorMessage3 {
+    font-family: "freight-sans-pro", Sans-serif;
+}
+
+.Login_div #label4 {
+    display: block;
+    text-transform: uppercase;
+    font-family: "Roboto", Sans-serif;
+    cursor: pointer;
+}
+
+.Login_div #password2 {
+    padding: 10px 15px 10px 15px;
+    width: 337px;
+    border: 1px solid black;
+    background-color: #ffffff;
+    font-size: 15px;
+    z-index: 0;
+}
+
+.Login_div #icon {
+    position: absolute;
+    right: 10px;
+    top: 35%;
+}
+
+.Login_div .password-container {
+    position: relative;
+    z-index: 0;
+}
+
+.Login_div .confirm-password-container {
+    position: relative;
+    z-index: 0;
+}
+
+.Login_div #icon2 {
+    position: absolute;
+    right: 10px;
+    top: 35%;
+}
+
+.Login_div .h2_again {
+    color: #23a455;
+    font-weight: 600;
+    font-family: "Roboto", Sans-serif;
+    font-size: 30px;
+}
+
+.Login_div .para_1 {
+    font-family: 'Roboto';
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+.Login_div .h_p_container {
+    width: 480px;
+    margin-top: 100px;
+}
+
+.Login_div .form1 {
+    padding: 30px;
+    box-sizing: border-box;
+    width: 430px;
+    background-color: #EFE4FF;
+}
+
+.Login_div #label1 {
+    display: block;
+    text-transform: uppercase;
+    font-family: "Roboto", Sans-serif;
+    cursor: pointer;
+}
+
+.Login_div #email {
+    padding: 10px 15px 10px 15px;
+    width: 337px;
+    border: 1px solid black;
+    background-color: #ffffff;
+    font-size: 15px;
+}
+
+.Login_div #email:active {
+    border: 2px solid rgb(206, 202, 202);
+}
+
+.Login_div #label2 {
+    display: block;
+    text-transform: uppercase;
+    font-family: "Roboto", Sans-serif;
+    cursor: pointer;
+}
+
+.Login_div #password {
+    padding: 10px 15px 10px 15px;
+    width: 337px;
+    border: 1px solid black;
+    background-color: #ffffff;
+    font-size: 15px;
+}
+
+.Login_div #label3 {
+    margin-left: 5px;
+    font-family: "Roboto", Sans-serif;
+}
+
+.Login_div #form_head button {
+    background-color: #8b43ff;
+    font-family: "freight-sans-pro", Sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 12px 80px 12px 80px;
+    border-radius: 50px 50px 50px 50px;
+    border: none;
+    color: white;
+    display: block;
+    margin: auto;
+    margin-top: 10px;
+}
+
+.Login_div #form_head button:hover {
+    transform: scale(1.1);
+    transition: .3s;
+    background-color: #6527d8;
+}
+
+.Login_div .a_tag a {
+    color: #8b43ff;
+    cursor: pointer;
+    font-family: "freight-sans-pro", Sans-serif;
+}
+
+.Login_div .a_tag {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.Login_div .main_form_div {
+    margin-top: 50px;
+}
+
+.Login_div #errorMessage {
+    font-family: "freight-sans-pro", Sans-serif;
+}
+
+.Login_div #errorMessage2 {
+    font-family: "freight-sans-pro", Sans-serif;
+}
+
+.Login_div #errorMessage3 {
+    font-family: "freight-sans-pro", Sans-serif;
+}
+
+.Login_div #label4 {
+    display: block;
+    text-transform: uppercase;
+    font-family: "Roboto", Sans-serif;
+    cursor: pointer;
+}
+
+.Login_div #password2 {
+    padding: 10px 15px 10px 15px;
+    width: 337px;
+    border: 1px solid black;
+    background-color: #ffffff;
+    font-size: 15px;
+    z-index: 0;
+}
+
+.Login_div #icon {
+    position: absolute;
+    right: 10px;
+    top: 35%;
+}
+
+.Login_div .password-container {
+    position: relative;
+    z-index: 0;
+}
+
+.Login_div .confirm-password-container {
+    position: relative;
+    z-index: 0;
+}
+
+.Login_div #icon2 {
+    position: absolute;
+    right: 10px;
+    top: 35%;
+}
+
+.Login_div .h2_again {
+    color: #23a455;
+    font-weight: 600;
+    font-family: "Roboto", Sans-serif;
+    font-size: 30px;
+}
+
+.Login_div .para_1 {
+    font-family: "Roboto", Sans-serif;
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+.Login_div .h_p_container {
+    width: 480px;
+    margin-top: 100px;
+    font-family: 'Roboto';
+}
+
+.Login_div .form_flex_div {
+    display: flex;
+    justify-content: space-around;
+    box-sizing: border-box;
+    padding: 50px 60px 50px 60px;
+}
+
+.Login_div #errorMessage {
+    color: red;
+}
+
+.Login_div #erroremail {
+    color: red;
+    font-family: "Roboto", Sans-serif;
+}
+
+.Login_div #errorMessage2 {
+    color: red;
+}
+
+.Login_div #errorMessage3 {
+    color: red;
+}
+
+.Login_div #sign_up {
+    text-align: center;
+    font-weight: 600;
+    font-family: "Roboto", Sans-serif;
+    color: #8b43ff;
+    margin-top: 10px;
+}
+
+.Login_div .divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.Login_div .divider p {
+    font-family: "Roboto", Sans-serif;
+    font-weight: 600;
+}
+
+.Login_div .divider span {
+    flex: 1;
+    height: 0.5px;
+    background-color: rgb(186, 186, 186);
+}
