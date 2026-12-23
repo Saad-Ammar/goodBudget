@@ -151,7 +151,7 @@ return(
                   <p>OR</p>
                   <span></span>
                 </div>
-                  <div  id="sign_up"><a onClick={onSignup}>Sign Up &gt;</a></div>
+                  <div  id="sign_up"><a  onClick={()=> changePage("Sign-up")} >Sign Up &gt;</a></div>
             </form>
 
             <div className="a_tag">

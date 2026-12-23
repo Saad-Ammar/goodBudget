@@ -1,6 +1,6 @@
 import "./App.css";
 import { useEffect, useState } from "react";
-
+import Chatbot from "./Chatbot";
 import Login from "./login.jsx";
 import Signup from "./signup.jsx";
 import Dashboard from "./dashboard.jsx";
@@ -39,12 +39,14 @@ function App() {
   }
  if (isLoggedIn) {
     return (
-      <Dashboard
-        onLogout={() => {
-          setIsLoggedIn(false);
-          changePage("login");
-        }}
-      />
+    <Dashboard
+  page={page}
+  changePage={changePage}
+  onLogout={() => {
+    setIsLoggedIn(false);
+    changePage("login");
+  }}
+/>
     );
   }
 
@@ -70,7 +72,9 @@ function App() {
     return <Signup changePage={changePage}/>;
   }
 
- 
+ if (page === "chatbot") {
+  return <Chatbot changePage={changePage}/>;
+}
  
   if (page === "Log-In") {
     return    <Login
