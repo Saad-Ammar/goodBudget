@@ -19,7 +19,10 @@ function Chatbot() {
     }
     const userMessage = message;
 
-    setMessages((prev) => [...prev, { text: userMessage, role: "user" }]);
+    setMessages((prev) => [
+  ...prev,
+  { message: userMessage, role: "user" },
+]);
 
     setMessage("");
     setIsTyping(true);
@@ -38,10 +41,10 @@ function Chatbot() {
         console.log("User message:", message);
         setIsTyping(false);
         console.log("AI response:", result.message);
-        setMessages((prev) => [
-          ...prev,
-          { text: result.message, role: "assistant" },
-        ]);
+  setMessages((prev) => [
+  ...prev,
+  { message: result.message, role: "assistant" },
+]);
         setMessage("");
       })
       .catch((error) => {
@@ -49,7 +52,22 @@ function Chatbot() {
         console.log(error.message);
       });
   }
-  
+function getChatHistory() {
+    fetch("/chat-history")
+        .then((response) => response.json())
+        .then((result) => {
+              console.log("Messages:", result.messages);
+console.log("First Message:", result.messages[0]);
+            setMessages(result.messages);
+        })
+        .catch((error) => {
+            console.log(error.message);
+        });
+}
+
+useEffect(() => {
+    getChatHistory();
+}, []);
   return (
     <>
       <div id="chat_div">
@@ -72,7 +90,7 @@ function Chatbot() {
                     setShowPopup(true);
                   }}
                 >
-                  {msg.text}
+                  {msg.message}
                 </div>
               ))}
               {isTyping && (

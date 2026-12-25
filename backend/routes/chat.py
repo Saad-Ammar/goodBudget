@@ -180,3 +180,18 @@ def chat():
     return jsonify({
         "message": final_answer
     })
+@chat_bp.route("/chat-history", methods=["GET"])
+def get_chat_history():
+    messages = ChatMessage.query.filter_by(
+        user_id=session["user_id"]
+    ).all()
+
+    return jsonify({
+        "messages": [
+            {
+                "message": item.message,
+                "role": item.role
+            }
+            for item in messages
+        ]
+    })
